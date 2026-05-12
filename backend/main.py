@@ -14,7 +14,7 @@ from .models import (
 )
 from .auth import (
     get_db, get_current_user, create_access_token,
-    authenticate_user, create_web_user, WebUser
+    authenticate_user, create_web_user, WebUser, get_password_hash
 )
 from .database import Task, Status, Priority, get_db as get_db_session
 from .crud import (
